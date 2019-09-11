@@ -19,7 +19,7 @@
 	• git init
 	• after this command, you will see (master) is added
 	8. Connect github repo
-	• git remote add origin https://github.com/Sungmin-Kim-0508/Mocha-Finanace.git
+	• git remote add origin https://github.com/Sungmin-Kim-0508/Mocha-Finance.git
 	9. Download master branch file to your local machine
 	• For now, there is only README.md in master branch
 	• git pull origin master --allow-unrelated-histories
